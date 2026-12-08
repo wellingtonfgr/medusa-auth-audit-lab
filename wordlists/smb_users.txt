@@ -1,0 +1,7 @@
+msfadmin
+user
+service
+postgres
+backup
+www-data
+nobody
